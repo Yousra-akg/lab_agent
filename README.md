@@ -100,6 +100,7 @@ Blade UI, validation des formulaires, traductions Laravel, packages Spatie
 - ✔ Génération d’un code propre et maintenable
 
 ## Organisation du dépôt
+```bash
 .agent/
 ├── rules/
 │   ├── laravel-structure.md
@@ -110,3 +111,4 @@ Blade UI, validation des formulaires, traductions Laravel, packages Spatie
 └── workflows/
     ├── create-feature.md
     └── update-module.md
+```
